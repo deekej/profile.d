@@ -43,15 +43,15 @@ alias   lt='ls -ltFhr  --color=auto'
 alias  lls='ls -1FSshr --color=auto'
 alias llsr='ls -1FSshr --color=auto -R'
 
+alias   ll='ls -ohvAF --color=auto'
+alias   lr='ls -ohvAF --color=auto -r'
+alias  ll.='ls -ohvAF --color=auto -d .*'
+
 # macOS doesn't support directories grouping with 'ls' command:
-if [[ "$(uname)" == Darwin ]]; then
-  alias  ll='ls -ohvAF --color=auto '
-  alias  li='ls -ohvAF --color=auto -r'
-  alias ll.='ls -ohvAF --color=auto -d .*'
-else
-  alias  ll='ls -ohvAF --color=auto --group-directories-first'
-  alias  li='ls -ohvAF --color=auto --group-directories-first -r'
-  alias ll.='ls -ohvAF --color=auto --group-directories-first -d .*'
+if [[ "$(uname)" != Darwin ]]; then
+  alias  lll='ls -ohvAF --color=auto --group-directories-first'
+  alias  llr='ls -ohvAF --color=auto --group-directories-first -r'
+  alias lll.='ls -ohvAF --color=auto --group-directories-first -d .*'
 fi
 
 alias tree='tree -a'
