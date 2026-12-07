@@ -86,6 +86,8 @@ case "$(uname -n)" in
       alias logout='gnome-session-quit --logout --no-prompt && exit'
     fi
 
+    alias npm='pnpm'
+
     alias terminator='terminator --maximize'
 
     alias xopen='xdg-open'
