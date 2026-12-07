@@ -22,9 +22,9 @@ case "$(uname -n)" in
   Normandy-SR*)
     # Preferred editor for local and remote sessions
     if [[ -n "${SSH_CONNECTION}" ]]; then
-      export EDITOR='vim -f'
+      export EDITOR='nvim'
     else
-      export EDITOR='gvim -f'
+      export EDITOR='neovide'
     fi
 
     if [[ "${USER}" == deekej ]]; then
@@ -37,7 +37,7 @@ case "$(uname -n)" in
     export PATH="${PATH}:${PNPM_HOME}"
 
     # Default editor for systemd units:
-    export SYSTEMD_EDITOR="/usr/bin/vim"
+    export SYSTEMD_EDITOR="/usr/bin/nvim"
 
     # Go workspace:
     export GOPATH="${HOME}/build/go"

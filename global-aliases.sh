@@ -88,6 +88,10 @@ case "$(uname -n)" in
 
     alias npm='pnpm'
 
+    # To support the switch to Neovim:
+    alias vim='nvim'
+    alias gvim='neovide --maximized --fork'
+
     alias terminator='terminator --maximize'
 
     alias xopen='xdg-open'
