@@ -82,7 +82,7 @@ alias scp-pass='scp -o PreferredAuthentications=password -o PubkeyAuthentication
 case "$(uname -n)" in
   Normandy-SR*)
     # Set logout only if GUI is running:
-    if [[ "$TERM" = "xterm" || "$TERM" = "xterm-256color" ]]; then
+    if [[ "${TERM}" = 'xterm' || "${TERM}" = 'xterm-256color' || "${TERM}" = 'xterm-ghostty' ]]; then
       alias logout='gnome-session-quit --logout --no-prompt && exit'
     fi
 
