@@ -33,6 +33,9 @@ case "$(uname -n)" in
       gpgconf --launch gpg-agent
     fi
 
+    export PNPM_HOME="${HOME}/.local/share/pnpm"
+    export PATH="${PATH}:${PNPM_HOME}"
+
     # Default editor for systemd units:
     export SYSTEMD_EDITOR="/usr/bin/vim"
 
